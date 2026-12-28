@@ -1,0 +1,8 @@
+{
+  "name": "Remix DesktopOS Companion",
+  "description": "A versatile computer application designed to streamline daily tasks, manage files, and boost overall desktop productivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
